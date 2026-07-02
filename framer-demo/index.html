@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#2563eb" />
+    <title>Joeman Studio 示範版</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./icon.svg" />
+    <link rel="stylesheet" href="./styles.css?v=demo-package" />
+  </head>
+  <body>
+    <div class="sf-shell">
+      <aside id="sidebar" class="sf-sidebar" aria-label="主要導覽"></aside>
+      <main class="sf-main" id="main-content" tabindex="-1">
+        <div id="page-content" class="page-content">
+          <div class="loading-card">
+            <div class="brand-mark small" aria-hidden="true"><span>J</span></div>
+            <strong>Joeman Studio 示範版載入中</strong>
+            <span>正在整理示範專案、拍攝日與同步建議。</span>
+          </div>
+        </div>
+      </main>
+      <nav id="bottom-tabs" class="bottom-tabs" aria-label="手機導覽"></nav>
+    </div>
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+    <div id="modal-root" class="modal-root hidden" aria-live="polite"></div>
+    <div id="drawer-root" class="drawer-root hidden"></div>
+    <script src="./demo-data.js?v=demo-package"></script>
+    <script src="./app.js?v=demo-package"></script>
+  </body>
+</html>
